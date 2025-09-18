@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section id="grid2">
+        <form id="grid" action="">
+            <label class="label" for="">Nome:</label>
+            <input id="nome" type="text" >
+            <label class="label" for="">Endereco:</label>
+            <input id="endereco" type="text" name="" id="">
+            <label class="label" for="">CEP:</label>
+            <input id="cep" type="text" oninput=mascara_cep() maxlength="10">
+            <label class="label" for="">CPF:</label>
+            <input id="cpf" type="text" oninput=mascara_cpf() maxlength="14">
+            <label class="label" for="">Telefone:</label>
+            <input id="telefone" type="text" placeholder="(31)99999-9999" oninput=mascara_telefone() maxlength="14">
+            <label class="label" for="">CNPJ:</label>
+            <input id="cnpj" type="text" oninput=mascara_cnpj() maxlength="18">
+            <label class="label" for="">Codigo:</label>
+            <input id="codigo" type="text" oninput=mascara_codigo() maxlength="20">
+            <input id="botao" type="submit" value="Enviar">
+        </form>
+    </section>
+    
+    <div id="modal" class="modal">
+  <div class="modal-content">
+    <p>Formulario Enviado!</p>
+    <input class="fechar" type="submit" value="X">
+  </div>
+
+</div>
+</body>
+</html>
